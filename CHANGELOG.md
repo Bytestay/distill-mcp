@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/Bytestay/distill-mcp/compare/bytestay-distill-mcp-v0.2.10...bytestay-distill-mcp-v0.2.11) (2026-12-10)
+
+
+### Documentation
+
+* add a demo screenshot under the README title ([#22](https://github.com/Bytestay/distill-mcp/issues/22)) ([b57d954](https://github.com/Bytestay/distill-mcp/commit/b57d95444a9ed592add333fadbf2e02dfd41473d))
+
 ## [0.2.10](https://github.com/Bytestay/distill-mcp/compare/bytestay-distill-mcp-v0.2.9...bytestay-distill-mcp-v0.2.10) (2026-11-23)
 
 
