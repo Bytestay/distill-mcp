@@ -11,6 +11,8 @@
 [![Glama](https://glama.ai/mcp/servers/Bytestay/distill-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bytestay/distill-mcp)
 [![Distill MCP server](https://mcprush.com/badge/bytestay-distill-mcp/card.svg)](https://mcprush.com/to/bytestay-distill-mcp?ref=badge)
 
+![Claude Code calls Distill on the Wikipedia JSON article and shows the title, word count, response time and the first paragraph of the Markdown](https://raw.githubusercontent.com/Bytestay/distill-mcp/main/docs/demo.png)
+
 Give your AI agent clean Markdown from any web page: the main content only, without navigation, ads or scripts. Distill honours robots.txt and AI opt-outs.
 
 The server is open source (MIT). It calls the [Distill API](https://distill.bytestay.pt), which is paid, with a free plan.
